@@ -1,0 +1,13 @@
+name: python-template # Replace with your project name
+services:
+  python-devcontainer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        UV_VERSION: 0.9.28
+        DEBIAN_VERSION: trixie
+    volumes:
+      - ../..:/workspace:cached
+    working_dir: /workspace
+    command: sleep infinity
