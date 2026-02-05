@@ -1,0 +1,1 @@
+"""VSA shared package."""
